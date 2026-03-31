@@ -79,7 +79,7 @@ const Header = () => {
 
             {/* Bottom Header  */}
             <div className=' hidden md:block  bg-[#16164e] mt-6 '>
-                <div className='max-w-[1200px] m-auto flex items-center h-[60px]'>
+                <div className='max-w-[1200px] m-auto flex items-center h-[60px] justify-between'>
                     <div>
                         <ul className='text-white flex gap-4 items-center'>
                             <Link href={'/'}><li>HOME</li></Link>
@@ -90,7 +90,9 @@ const Header = () => {
                         </ul>
 
                     </div>
-                    <div></div>
+                    <div className='text-white border-l pl-3'>
+                        VERIFY CERTIFICATION
+                    </div>
                 </div>
             </div>
 
