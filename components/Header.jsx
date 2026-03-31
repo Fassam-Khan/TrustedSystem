@@ -2,8 +2,7 @@ import React from 'react'
 import { FaFacebook, TextAlignEnd, FaTwitter, FaInstagram, FaLinkedin, FaMapMarkerAlt, FaBars ,FaYoutube, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
 import Image from 'next/image';
 import Link from 'next/link';
-import MobileMenue from './MobileMenue';
-
+import { MobileMenue } from './MobileMenue';
 
 const Header = () => {
    

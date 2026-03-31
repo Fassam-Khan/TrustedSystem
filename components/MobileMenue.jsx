@@ -1,44 +1,44 @@
-"use client"
-import React from 'react'
-import { Button } from './ui/button'
+import { Button } from "@/components/ui/button"
+import Link from "next/link"
 import {
-    Drawer,
-    DrawerClose,
-    DrawerContent,
-    DrawerDescription,
-    DrawerFooter,
-    DrawerHeader,
-    DrawerTitle,
-    DrawerTrigger,
-  } from "@/components/ui/drawer"
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
+} from "@/components/ui/drawer"
+import { FaBars } from "react-icons/fa"
 
-const MobileMenue = () => {
+export function MobileMenue() {
   return (
-    <div>
-      <Drawer>
-        <DrawerTrigger asChild>
-          <Button>Open</Button>
-        </DrawerTrigger>
-
-        <DrawerContent>
-          <DrawerHeader>
-            <DrawerTitle>Are you absolutely sure?</DrawerTitle>
-            <DrawerDescription>
-              This action cannot be undone.
-            </DrawerDescription>
-          </DrawerHeader>
-
-          <DrawerFooter>
-            <Button>Submit</Button>
-            <DrawerClose asChild>
-              <Button variant="outline">Cancel</Button>
-            </DrawerClose>
-          </DrawerFooter>
-
-        </DrawerContent>
-      </Drawer>
-    </div>
+    <Drawer direction="right">
+      <DrawerTrigger asChild>
+        <Button variant="outline"><FaBars/></Button>
+      </DrawerTrigger>
+      <DrawerContent className="bg-[#16164e] text-white text-xl" >
+        <DrawerHeader>
+          <DrawerTitle>
+          <DrawerClose asChild className="absolute right-[10px]">
+            <Button variant="outline">Cancel</Button>
+          </DrawerClose>
+          </DrawerTitle>
+          <DrawerDescription></DrawerDescription>
+        </DrawerHeader>
+        <div className="no-scrollbar overflow-y-auto px-4 mt-10">
+         <ul className="flex flex-col gap-10 justify-center">
+            <Link href={'/'}><li>HOME</li></Link>
+            <Link href={'/'}><li>STANDARDS</li></Link>
+            <Link href={'/'}><li>INSPECTION</li></Link>
+            <Link href={'/'}><li>TRAINING</li></Link>
+            <Link href={'/'}><li>VERIFY CERTIFICATE / REPORT</li></Link>
+            <Link href={'/'}><li>VERIFY PERSONAL CERTIFICATE</li></Link>
+         </ul>
+        </div>
+        
+      </DrawerContent>
+    </Drawer>
   )
 }
-
-export default MobileMenue
